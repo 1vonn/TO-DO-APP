@@ -1,0 +1,69 @@
+.hero {
+    background-image: url('../../assets/hero.jpg'); /* must match file name exactly */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;           /* ensure section has height */
+    position: relative;
+    color: white;
+    text-align: center;
+    padding-top: 2px;
+    
+}
+
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.hero-ctas a {
+    font-size: 1.5rem;
+    margin: 0 10px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn.primary {
+    background-color: aqua;
+    color: black;
+}
+
+.btn.primary:hover {
+    background-color: blanchedalmond;
+}
+
+.btn.ghost {
+    background-color: aqua;
+    color: black;
+    border: 2px solid white;
+}
+
+.btn.ghost:hover {
+    background-color: aqua;
+    color: beige;
+}

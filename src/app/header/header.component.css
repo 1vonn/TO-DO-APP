@@ -1,0 +1,18 @@
+.header{
+
+    background-color: rgb(206, 186, 137);
+    color: black;
+    padding: 12px 14px;
+    font-size: 1.5rem;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav a{
+    color: black;
+    margin-left: 16px;
+    text-decoration: none;
+    font-weight: bold;
+}
